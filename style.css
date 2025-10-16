@@ -1,0 +1,110 @@
+/* RESET GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Header styles are in header.css. Keep minimal fallbacks here. */
+nav ul { list-style: none; }
+
+/* DESTAQUE */
+.destaque {
+  background-color: #2d8d3e;
+  padding: 20px;
+  text-align: center;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  width: 95%;
+}
+
+/* IMAGEM DESTAQUE */
+.caixa-branca img {
+  width: 100%;
+  max-height: 320px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 9px solid #FCF0D9; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto; 
+}
+
+.caixa-branca img:hover {
+  transform: scale(1.05) rotate(1deg);
+  filter: brightness(1.1) contrast(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* BLOCO TELEFONE */
+.telefone {
+  background: linear-gradient(135deg, #ff3b3b, #d91e1e);
+  color: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  margin: 25px auto;
+  border: 5px solid #fff;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.telefone:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+.telefone p {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.telefone span {
+  font-size: 26px;
+  font-weight: bold;
+  display: block;
+}
+
+.telefone h3 {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* GALERIA */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+  background: linear-gradient(135deg, #faefdc 70%, #f7c873 100%);
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+  margin: 25px auto;
+  width: 95%;
+  border: 5px solid #ffffff;
+}
+
+/* Footer styles moved to header.css for consistency. */

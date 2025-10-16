@@ -1,0 +1,127 @@
+/* Header & Footer - Responsividade */
+/* Este arquivo overrideia estilos específicos de header/footer e
+   garante comportamento adequado em mobile, tablet e desktop. */
+
+/* Mostrar por padrão as imagens desktop e esconder as mobile; media queries
+   vão inverter isso em telas pequenas. */
+.desktop { display: block !important; }
+.mobile { display: none !important; }
+
+/* Header geral */
+header {
+  width: 100%;
+  padding: 12px 0 6px;
+  position: relative;
+  background: transparent;
+}
+
+.container-img-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.img-logo {
+  max-width: 220px;
+  width: 45%;
+  height: auto;
+}
+.img-logo.mobile { max-width: 160px; }
+
+/* Menu de navegação */
+.menu-navegacao {
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 10px 18px;
+  flex-wrap: wrap;
+}
+
+.menu-navegacao li a {
+  display: inline-block;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  background: transparent;
+}
+
+.rodape {
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 18px 16px;
+}
+
+.container-img-rodape,
+.container-endereco,
+.container-faleconosco {
+  flex: 1 1 220px; /* cresce e encolhe, largura mínima 220px */
+  min-width: 200px;
+}
+
+.container-img-rodape { display:flex; justify-content:center; align-items:center; }
+.img-rodape { max-width: 160px; height: auto; display:block; margin: 0 auto; }
+
+.localizacao img,
+#icon-instagram { width: 22px; height: auto; vertical-align: middle; margin-right: 6px; }
+
+.container-creditos { text-align: center; padding: 6px 8px 18px; }
+
+/* Pequenas melhorias visuais */
+.endereco, .faleconosco { text-align: left; line-height: 1.4; }
+
+/* Media queries para responsividade */
+
+/* Mobile - telas pequenas */
+@media (max-width: 600px) {
+  .desktop { display: none !important; }
+  .mobile { display: block !important; }
+
+  header { padding: 8px 6px; }
+
+  .container-img-logo { margin-top: 6px; }
+  .img-logo { width: 56%; max-width: 140px; }
+
+  .menu-navegacao { flex-direction: column; gap: 8px; padding-bottom: 12px; }
+  .menu-navegacao li a { font-size: 14px; }
+
+  .rodape { flex-direction: column; align-items: center; text-align: center; padding: 14px 10px; }
+  .container-endereco, .container-faleconosco { min-width: 100%; }
+  .endereco, .faleconosco { text-align: center; }
+  .container-creditos { padding-top: 8px; }
+}
+
+/* Tablet - telas médias */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .desktop { display: none !important; }
+  .mobile { display: block !important; }
+
+  .img-logo { max-width: 190px; width: 40%; }
+  .menu-navegacao { gap: 14px; }
+
+  .rodape { padding: 18px 24px; }
+}
+
+/* Desktop - telas grandes */
+@media (min-width: 1025px) {
+  .desktop { display: block !important; }
+  .mobile { display: none !important; }
+
+  .img-logo { max-width: 260px; }
+  .menu-navegacao { gap: 26px; }
+}
+
+/* Links do nav com melhor foco ao tabular */
+.menu-navegacao li a:focus,
+.menu-navegacao li a:hover {
+  outline: none;
+  background: rgba(0,0,0,0.06);
+}
